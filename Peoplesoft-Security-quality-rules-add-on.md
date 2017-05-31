@@ -6,7 +6,7 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 # CAST AIP compatibility
 
 This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.
-Please refer to appropriate Technology Extension for PeopleSoft's version release notes :1st_place_medal: 
+Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
 
 # Installation instructions
