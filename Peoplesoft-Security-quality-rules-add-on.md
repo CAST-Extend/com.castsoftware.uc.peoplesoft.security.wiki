@@ -1,0 +1,17 @@
+Welcome to the com.castsoftware.uc.peoplesoft.security wiki!
+# Introduction
+
+This extension adds custom quality rules on top of PeopleSoft standard quality rules. Rules are computed by Extension SDK at application level. Violations are attached to PeopleCode objects.
+
+# CAST AIP compatibility
+
+This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.
+Please refer to appropriate Technology Extension for PeopleSoft's version release notes :1st_place_medal: 
+[CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
+
+# Installation instructions
+TBD
+
+# What results can you expect?
+New quality rules will be visible in CAST Dashboards.
+They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**
