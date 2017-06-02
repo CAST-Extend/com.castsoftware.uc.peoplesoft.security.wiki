@@ -12,7 +12,10 @@ Please refer to appropriate Technology Extension for PeopleSoft's version releas
 # Installation instructions
 
 Select the following custom extension:
-com.castsoftware.uc.peoplesoft.security.5.0.4
+
+**com.castsoftware.uc.peoplesoft.security.5.0.4**, seen in Manage Extension dialog as:
+**Technology Extension For Peoplesoft - Custom Security Rules add-on**
+
 a dependency has been set to install automatically com.castsoftware.peoplesoft.5.0.3
 
 # What results can you expect?
