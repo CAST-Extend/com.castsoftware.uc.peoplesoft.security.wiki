@@ -10,7 +10,10 @@ Please refer to appropriate Technology Extension for PeopleSoft's version releas
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
 
 # Installation instructions
-TBD
+
+Select the following custom extension:
+com.castsoftware.uc.peoplesoft.security.5.0.4
+a dependency has been set to install automatically com.castsoftware.peoplesoft.5.0.3
 
 # What results can you expect?
 New quality rules will be visible in CAST Dashboards.
