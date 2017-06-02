@@ -9,6 +9,15 @@ This extension requires and depends on Technology Extension for PeopleSoft v5.0.
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
 
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |  X   |    o   |    o      | 
+
+
 # Installation instructions
 
 Select the following custom extension:
@@ -21,3 +30,4 @@ a dependency has been set to install automatically com.castsoftware.peoplesoft.5
 # What results can you expect?
 New quality rules will be visible in CAST Dashboards.
 They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**
+
