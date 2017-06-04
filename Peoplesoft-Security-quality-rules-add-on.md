@@ -15,7 +15,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |  X   |    o   |    o      | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png      | 
 
 
 # Installation instructions
