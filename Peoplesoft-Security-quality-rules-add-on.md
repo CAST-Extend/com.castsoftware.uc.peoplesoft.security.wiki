@@ -25,9 +25,17 @@ Select the following custom extension:
 **com.castsoftware.uc.peoplesoft.security.5.0.4**, seen in Manage Extension dialog as:
 **Technology Extension For Peoplesoft - Custom Security Rules add-on**
 
-a dependency has been set to install automatically com.castsoftware.peoplesoft.5.0.3
+Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select it, it will be downloaded and installed automatically.
 
 # What results can you expect?
+
 New quality rules will be visible in CAST Dashboards.
-They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**
+They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**.
+
+## List of quality rules - per technical criteria
+
+| 66062       | Secure Coding - Input Validation | 
+| ------------|:---------------------------------|
+| 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 ) |
+| 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
 
