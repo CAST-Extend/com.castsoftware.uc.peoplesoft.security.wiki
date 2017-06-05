@@ -27,6 +27,24 @@ Select the following custom extension:
 
 Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select it, it will be downloaded and installed automatically.
 
+# Configuration instructions
+
+Once registered, this extension is integrated to the normal process of a PeopleSoft analysis.
+If installed after a first PeopleSoft snapshot, the specific quality rules must be imported from Dashboard Service prior the first snapshot with security rules:
+* Edit Dashboard Service
+* Import Assessment Model
+
+If installed on a fresh triplet, a unique Import Assessment Model is sufficient. Both standard PeopleSoft quality rules and custom PeopleSoft security quality rules will be imported from Dashboard Service to CMS Assessment Model.
+
+# Operation instructions
+
+After each analysis, it is important to check manually (can be automated) the SDK application level log file.
+Only this file will tell if the specific processing has been performed correctly.
+The file name is XXXX.
+Location is in LISA folder and can be found from CAST MS task list as follow:
+
+XXXX
+
 # What results can you expect?
 
 New quality rules will be visible in CAST Dashboards.
