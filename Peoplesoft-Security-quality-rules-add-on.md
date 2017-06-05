@@ -40,8 +40,8 @@ If installed on a fresh triplet, a unique Import Assessment Model is sufficient.
 
 After each analysis, it is important to check manually (can be automated) the SDK application level log file.
 Only this file will tell if the specific processing has been performed correctly.
-The file name is XXXX.
-Location is in LISA folder and can be found from CAST MS task list as follow:
+The file name is **ApplicationExtensions.castlog**.
+Location is in **LISA folder** and can be found from CAST MS task list as follow:
 
 ![Select task corresponding to Application Level extensions execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_select_task_001.png)
 
