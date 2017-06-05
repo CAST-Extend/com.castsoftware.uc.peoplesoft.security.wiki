@@ -43,7 +43,14 @@ Only this file will tell if the specific processing has been performed correctly
 The file name is XXXX.
 Location is in LISA folder and can be found from CAST MS task list as follow:
 
-XXXX
+![Select task corresponding to Application Level extensions execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_select_task_001.png)
+
+Then click on the link in Summary panel, and check the log messages.
+![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_appext_log_sample001.png)
+
+Normal log messages: TOBE listed here.
+
+Abnormal execution will be reported as an uncaught exception, or other managed message.
 
 # What results can you expect?
 
