@@ -69,6 +69,7 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
 
 # Extension versions Release Notes
+
 ## Version 5.0.4
 Initial version. Package initialization. Not for use.
 
@@ -77,3 +78,6 @@ First functional version.
 
 ## Version 5.0.6
 Refined version. Tested in multiple environments.
+
+## Version 5.0.7
+New icon. Release Notes. Upgrade of SDK application level API to cast_upgrade_1_5_16.
