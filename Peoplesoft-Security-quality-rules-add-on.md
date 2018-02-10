@@ -22,10 +22,12 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 Select the following custom extension:
 
-**com.castsoftware.uc.peoplesoft.security.5.0.4**, seen in Manage Extension dialog as:
+**com.castsoftware.uc.peoplesoft.security.5.0.x**, seen in Manage Extension dialog as:
 **Technology Extension For Peoplesoft - Custom Security Rules add-on**
 
-Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select it, it will be downloaded and installed automatically.
+5.0.x
+
+Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select the latter, it will be downloaded and installed automatically. This is to ensure com.castsoftware.uc.peoplesoft.security is never installed alone.
 
 # Configuration instructions
 
@@ -35,6 +37,8 @@ If installed after a first PeopleSoft snapshot, the specific quality rules must 
 * Import Assessment Model
 
 If installed on a fresh triplet, a unique Import Assessment Model is sufficient. Both standard PeopleSoft quality rules and custom PeopleSoft security quality rules will be imported from Dashboard Service to CMS Assessment Model.
+
+Please note this operation (Import Assessment Model) in no more required with AIP 8.3.0 and above.
 
 # Operation instructions
 
@@ -64,3 +68,12 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 ) |
 | 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
 
+# Extension versions Release Notes
+## Version 5.0.4
+Initial version. Package initialization. Not for use.
+
+## Version 5.0.5
+First functional version.
+
+## Version 5.0.6
+Refined version. Tested in multiple environments.
