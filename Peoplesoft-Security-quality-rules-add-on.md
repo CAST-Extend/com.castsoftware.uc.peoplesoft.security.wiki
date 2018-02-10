@@ -1,4 +1,8 @@
 Welcome to the com.castsoftware.uc.peoplesoft.security wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
 # Introduction
 
 This extension adds custom quality rules on top of PeopleSoft standard quality rules. Rules are computed by Extension SDK at application level. Violations are attached to PeopleCode objects.
