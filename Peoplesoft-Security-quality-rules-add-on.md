@@ -11,6 +11,16 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 
 # CAST AIP compatibility
 
+| CAST AIP release       | Supported |
+| -----------------------|-----------|
+| AIP 8.3.4 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
+| AIP 8.3.x (x < 4) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
+| AIP 8.2.12 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
+| AIP 8.2.x (x < 12) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
+| AIP 8.1.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
+| AIP 8.0.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
+| AIP 7.3.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
+
 This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
@@ -19,9 +29,9 @@ Please refer to appropriate Technology Extension for PeopleSoft's version releas
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
-| -----------------------|:----:|:------:|:--------: |
-| AIP 8.2.12 or superior, AIP 8.3.4 or superior |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| CSS2 | Oracle | Microsoft |
+|:----:|:------:|:--------: |
+|   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
 
 # Installation instructions
