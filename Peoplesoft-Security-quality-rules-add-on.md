@@ -51,18 +51,19 @@ Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you d
 Once registered, this extension is integrated to the normal process of a PeopleSoft analysis.
 If installed after a first PeopleSoft snapshot, the specific quality rules must be imported from Dashboard Service prior the first snapshot with security rules:
 * Edit Dashboard Service
-* Import Assessment Model
+* Import Assessment Model ( for AIP 8.2.x)
 
 If installed on a fresh triplet, a unique Import Assessment Model is sufficient. Both standard PeopleSoft quality rules and custom PeopleSoft security quality rules will be imported from Dashboard Service to CMS Assessment Model.
 
-Please note this operation (Import Assessment Model) in no more required with AIP 8.3.0 and above.
+Please note this operation (Import Assessment Model) in **no more required with AIP 8.3.0 and above**.
 
 # Operation instructions
 
 After each analysis, it is important to check manually (can be automated) the SDK application level log file.
 Only this file will tell if the specific processing has been performed correctly.
-The file name is **ApplicationExtensions.castlog**.
-Location is in **LISA folder** and can be found from CAST MS task list as follow:
+The file name was _ApplicationExtensions.castlog_, and now **ApplicationExtensions-20190504-151734.castlog**.
+Location was in _LISA folder_ and now since 8.3.x in normal Log folder.
+The log can be found from CAST MS task list as follow:
 
 ![Select task corresponding to Application Level extensions execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_select_task_001.png)
 
