@@ -21,9 +21,10 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 | AIP 8.0.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 | AIP 7.3.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 
-This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.
+This extension requires and depends on Technology Extension for PeopleSoft v5.0.x or v5.1.x
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
+https://doc.castsoftware.com/display/TECHNOS/PeopleSoft+5.1+-+Release+Notes#PeopleSoft5.1-ReleaseNotes-CASTAIPcompatibility
 
 # Supported DBMS servers
 
