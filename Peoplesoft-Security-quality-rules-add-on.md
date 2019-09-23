@@ -31,7 +31,7 @@ Please refer to appropriate Technology Extension for PeopleSoft's version releas
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CSS2 | Oracle | Microsoft |
+| CSS2 and CSS3 | Oracle | Microsoft |
 |:----:|:------:|:--------: |
 |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
