@@ -13,7 +13,7 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 
 | CAST AIP release       | Supported |
 | -----------------------|-----------|
-| AIP 8.3.6 to 8.3.12 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
+| AIP 8.3.6 to 8.3.15 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.3.x (x < 6) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 | AIP 8.2.12 to 8.2.16 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.2.x (x < 12) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
