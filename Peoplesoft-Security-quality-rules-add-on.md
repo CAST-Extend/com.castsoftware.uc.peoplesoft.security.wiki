@@ -99,4 +99,6 @@ First functional version.
 Refined version. Tested in multiple environments.
 
 ## Version 5.0.7
-New icon. Release Notes. Upgrade of SDK application level API to cast_upgrade_1_5_16.
+New icon.     
+Upgrade of SDK application level API to cast_upgrade_1_6-2, and link to open_source_file instead of my_open_source_file to fix an exception:    
+`UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1921: character maps to <undefined>  ` 
