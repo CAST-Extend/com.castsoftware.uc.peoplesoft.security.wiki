@@ -13,7 +13,7 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 
 | CAST AIP release       | Supported |
 | -----------------------|-----------|
-| AIP 8.3.6 to 8.3.15 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
+| AIP 8.3.6 to 8.3.27 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.3.x (x < 6) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 | AIP 8.2.12 to 8.2.16 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.2.x (x < 12) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
@@ -40,12 +40,12 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 Select the following custom extension:
 
-**com.castsoftware.uc.peoplesoft.security.5.0.x**, seen in Manage Extension dialog as:
+**com.castsoftware.uc.peoplesoft.security.5.x.y**, seen in Manage Extension dialog as:
 **Technology Extension For Peoplesoft - Custom Security Rules add-on**
 
 5.0.x
 
-Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select the latter, it will be downloaded and installed automatically. This is to ensure com.castsoftware.uc.peoplesoft.security is never installed alone.
+Note: a dependency has been set with com.castsoftware.peoplesoft.5.1.8, so you don't need to select the latter, it will be downloaded and installed automatically. This is to ensure com.castsoftware.uc.peoplesoft.security is never installed alone.
 
 # Configuration instructions
 
@@ -86,6 +86,9 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | ------------|:---------------------------------|
 | 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 ) |
 | 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
+| 2104824     | Avoid File Path manipulation vulnerabilities in PeopleCode ( CWE-73 ) |
+| 2104826     | Avoid OS Command injection vulnerabilities in PeopleCode ( CWE-78 ) |
+| 2104828     | Avoid Log Forging vulnerabilities in PeopleCode ( CWE-117 ) |
 
 # Extension versions Release Notes
 
@@ -100,5 +103,9 @@ Refined version. Tested in multiple environments.
 
 ## Version 5.0.7
 New icon.     
-Upgrade of SDK application level API to cast_upgrade_1_6-2, and link to open_source_file instead of my_open_source_file to fix an exception:    
+Upgrade of SDK application level API to cast_upgrade_1_6_2, and link to open_source_file instead of my_open_source_file to fix an exception:    
 `UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1921: character maps to <undefined>  ` 
+
+## Version 5.1.0
+Addition of 3 new quality rules  
+Upgrade of SDK application level API to cast_upgrade_1_6_5
