@@ -106,6 +106,6 @@ New icon.
 Upgrade of SDK application level API to cast_upgrade_1_6_2, and link to open_source_file instead of my_open_source_file to fix an exception:    
 `UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1921: character maps to <undefined>  ` 
 
-## Version 5.1.0
+## Version 5.1.3
 Addition of 3 new quality rules  
 Upgrade of SDK application level API to cast_upgrade_1_6_5
