@@ -82,13 +82,20 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 
 ## List of quality rules - per technical criteria
 
-| 66062       | Secure Coding - Input Validation | 
-| ------------|:---------------------------------|
-| 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 ) |
-| 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
-| 2104824     | Avoid File Path manipulation vulnerabilities in PeopleCode ( CWE-73 ) |
-| 2104826     | Avoid OS Command injection vulnerabilities in PeopleCode ( CWE-78 ) |
-| 2104828     | Avoid Log Forging vulnerabilities in PeopleCode ( CWE-117 ) |
+| 66062       | Secure Coding - Input Validation                                      | since release | 
+| ------------|:----------------------------------------------------------------------|:--------------|
+| 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 )          |5.0.0|
+| 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 )          |5.0.0|
+| 2104824     | Avoid File Path manipulation vulnerabilities in PeopleCode ( CWE-73 ) |5.1.3|
+| 2104826     | Avoid OS Command injection vulnerabilities in PeopleCode ( CWE-78 )   |5.1.3|
+| 2104828     | Avoid Log Forging vulnerabilities in PeopleCode ( CWE-117 )           |5.1.3|
+| 2104836     | Avoid using XML DTD validation leading to External Entity Reference (XXE) in PeopleCode (CWE-611)           |TBD|
+
+| 66064       | Secure Coding - Weak Security Features                                | since release | 
+| ------------|:----------------------------------------------------------------------|:--------------|
+| 2104830     | Avoid dangerous File upload in PeopleCode (CWE-434)                   |TBD|
+| 2104832     | Avoid weak hash algorithm in PeopleCode (CWE-328)                     |TBD|
+| 2104834     | Avoid weak encryption algorithm in PeopleCode (CWE-327)               |TBD|
 
 # Extension versions Release Notes
 
