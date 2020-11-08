@@ -116,3 +116,7 @@ Upgrade of SDK application level API to cast_upgrade_1_6_2, and link to open_sou
 ## Version 5.1.3
 Addition of 3 new quality rules  
 Upgrade of SDK application level API to cast_upgrade_1_6_5
+
+## Version 5.1.4
+Addition of tags on custom quality rules for Engineering Dashboard and Report Generator standard compliance templates   
+Addition (in advance) of 4 new quality rules in metric tree  (non yet computed)   
