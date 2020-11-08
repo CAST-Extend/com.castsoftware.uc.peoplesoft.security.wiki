@@ -13,13 +13,10 @@ This extension adds custom quality rules on top of PeopleSoft standard quality r
 
 | CAST AIP release       | Supported |
 | -----------------------|-----------|
-| AIP 8.3.6 to 8.3.27 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
+| AIP 8.3.6 to 8.3.28+ |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.3.x (x < 6) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 | AIP 8.2.12 to 8.2.16 |![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |
 | AIP 8.2.x (x < 12) |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
-| AIP 8.1.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
-| AIP 8.0.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
-| AIP 7.3.x |![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |
 
 This extension requires and depends on Technology Extension for PeopleSoft v5.0.x or v5.1.x
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
@@ -78,7 +75,7 @@ Abnormal execution will be reported as an uncaught exception, or other managed m
 # What results can you expect?
 
 New quality rules will be visible in CAST Dashboards.
-They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**.
+They are contributing to following Technical Criteria (see below tables) :   
 
 ## List of quality rules - per technical criteria
 
@@ -89,13 +86,13 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | 2104824     | Avoid File Path manipulation vulnerabilities in PeopleCode ( CWE-73 ) |5.1.3|
 | 2104826     | Avoid OS Command injection vulnerabilities in PeopleCode ( CWE-78 )   |5.1.3|
 | 2104828     | Avoid Log Forging vulnerabilities in PeopleCode ( CWE-117 )           |5.1.3|
-| 2104836     | Avoid using XML DTD validation leading to External Entity Reference (XXE) in PeopleCode (CWE-611)           |TBD|
+| 2104836     | Avoid using XML DTD validation leading to External Entity Reference (XXE) in PeopleCode (CWE-611)           |TBD (wave2)|
 
 | 66064       | Secure Coding - Weak Security Features                                | since release | 
 | ------------|:----------------------------------------------------------------------|:--------------|
-| 2104830     | Avoid dangerous File upload in PeopleCode (CWE-434)                   |TBD|
-| 2104832     | Avoid weak hash algorithm in PeopleCode (CWE-328)                     |TBD|
-| 2104834     | Avoid weak encryption algorithm in PeopleCode (CWE-327)               |TBD|
+| 2104830     | Avoid dangerous File upload in PeopleCode (CWE-434)                   |TBD (wave2)|
+| 2104832     | Avoid weak hash algorithm in PeopleCode (CWE-328)                     |TBD (wave2)|
+| 2104834     | Avoid weak encryption algorithm in PeopleCode (CWE-327)               |TBD (wave2)|
 
 # Extension versions Release Notes
 
@@ -119,4 +116,4 @@ Upgrade of SDK application level API to cast_upgrade_1_6_5
 
 ## Version 5.1.4
 Addition of tags on custom quality rules for Engineering Dashboard and Report Generator standard compliance templates   
-Addition (in advance) of 4 new quality rules in metric tree  (non yet computed)   
+Addition (in advance of wave2) of 4 new quality rules in metric tree  (non yet computed)   
