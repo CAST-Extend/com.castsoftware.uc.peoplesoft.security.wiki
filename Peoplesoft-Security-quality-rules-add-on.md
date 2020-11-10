@@ -86,13 +86,13 @@ They are contributing to following Technical Criteria (see below tables) :
 | 2104824     | Avoid File Path manipulation vulnerabilities in PeopleCode ( CWE-73 ) |5.1.3|
 | 2104826     | Avoid OS Command injection vulnerabilities in PeopleCode ( CWE-78 )   |5.1.3|
 | 2104828     | Avoid Log Forging vulnerabilities in PeopleCode ( CWE-117 )           |5.1.3|
-| 2104836     | Avoid using XML DTD validation leading to External Entity Reference (XXE) in PeopleCode (CWE-611)           |TBD (wave2)|
+| 2104836     | Avoid using XML DTD validation leading to External Entity Reference (XXE) in PeopleCode (CWE-611)           |5.2.0|
 
 | 66064       | Secure Coding - Weak Security Features                                | since release | 
 | ------------|:----------------------------------------------------------------------|:--------------|
-| 2104830     | Avoid dangerous File upload in PeopleCode (CWE-434)                   |TBD (wave2)|
-| 2104832     | Avoid weak hash algorithm in PeopleCode (CWE-328)                     |TBD (wave2)|
-| 2104834     | Avoid weak encryption algorithm in PeopleCode (CWE-327)               |TBD (wave2)|
+| 2104830     | Avoid dangerous File upload in PeopleCode (CWE-434)                   |5.2.0|
+| 2104832     | Avoid weak hash algorithm in PeopleCode (CWE-328)                     |5.2.0|
+| 2104834     | Avoid weak encryption algorithm in PeopleCode (CWE-327)               |5.2.0|
 
 
 
@@ -124,3 +124,6 @@ Upgrade of SDK application level API to cast_upgrade_1_6_5
 ## Version 5.1.4
 Addition of tags on custom quality rules for Engineering Dashboard and Report Generator standard compliance templates   
 Addition (in advance of wave2) of 4 new quality rules in metric tree  (non yet computed)   
+
+## Version 5.2.0
+Addition of 4 new quality rules, see above paragraph 'List of quality rules - per technical criteria'   
