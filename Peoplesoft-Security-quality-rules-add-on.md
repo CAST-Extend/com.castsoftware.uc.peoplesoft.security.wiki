@@ -129,6 +129,6 @@ Addition (in advance of wave2) of 4 new quality rules in metric tree  (non yet c
 Addition of 4 new quality rules, see above paragraph 'List of quality rules - per technical criteria'  
 
 ## Version 5.2.1
-Moved `localSiteDiagnose` for all 9 QRs from `DSS_DIAG_SCOPE_GENERIC_NUM` (generic for SDK rules) to `CCCC` (as already cloned for 7 of the 9 standard QRs computed with SDK).  
+Moved `localSiteDiagnose` for all 9 QRs from `DSS_DIAG_SCOPE_GENERIC_NUM` (generic for SDK rules) to `PSOFT_DIAG_SCOPE_PROP` (as already cloned for 7 of the 9 standard QRs computed with SDK).  
 This fixes the limitation / disalignment of the 9 custom security QRs not filtering the Vanilla violations.   
  
