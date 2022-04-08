@@ -101,6 +101,9 @@ The quality rules computed by this extension do not filter out the Vanilla viola
 Standard PeopleSoft quality rules do filter them out (since PeopleSoft Analyzer 5.1.0).   
 So this is a feature that is misaligned, and could be fixed soon (detected with 5.1.4 on 11/09/2020).   
 
+# Potential enhancemen
+Add a bookmark for the input (data aquisition), so each violation has 2 bookmarks : source and sink.   
+
 # Extension versions Release Notes
 
 ## Version 5.0.4
