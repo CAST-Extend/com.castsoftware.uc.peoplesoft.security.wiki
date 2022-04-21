@@ -140,4 +140,4 @@ Changes in last 4 new quality rules: new refined target pattern identification. 
 
 ## Version 5.2.3
 Update of tags with new OWASP Top Ten 2021 and Top 25 2021, from com.castsoftware.qualitystandards.20220418.0.0-funcrel       
-Addition of tags documentation (same origin com.castsoftware.qualitystandards.20220418.0.0-funcrel). This doc is now visible with a Tooltip in Dashboard (mouse over) since ED 2.6.0-funcrel, See RNs at https://doc.castsoftware.com/display/DASHBOARDS/2.6#feature-improvements       
+Update of dependency to com.castsoftware.qualitystandards.20220418.0.0-funcrel). This make the tag's description visible with a Tooltip in Dashboard (mouse over) since ED 2.6.0-funcrel, See RNs at https://doc.castsoftware.com/display/DASHBOARDS/2.6#feature-improvements       
